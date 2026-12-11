@@ -43,7 +43,7 @@ export default {
     url: "https://LeoWoW007.github.io/Ensemble_PvE_guild/",
     // Guild logo (SVG or square PNG, at least 256x256 recommended).
     // Empty = demo crest of the faction (crest-alliance.svg / crest-horde.svg).
-    logo: "",
+    logo: "/public/images/logo/background003.png",
     // Browser tab icon.
     favicon: "/favicon.svg",
     // Image for social previews (1200x630). Empty = the logo.
