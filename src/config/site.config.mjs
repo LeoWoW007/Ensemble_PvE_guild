@@ -21,14 +21,14 @@ export default {
   // --------------------------------------------------------------------------
   site: {
     // Full guild name, shown in the header, page titles and footer.
-    name: "Stormwatch",
+    name: "Ensemble",
     // Short name for the header on phones. Empty = same as `name`.
-    shortName: "Stormwatch",
+    shortName: "Ensemble",
     // Motto shown in the homepage hero.
-    tagline: "Together, we shape Azeroth.",
+    tagline: "Together, Forever.",
     // Description for search engines and social previews (~160 characters max).
     description:
-      "Stormwatch is a Horde guild in World of Warcraft: Forever: dungeons, raids and a welcoming community.",
+      "Ensemble is an Ally guild in World of Warcraft: Forever: dungeons, raids and a welcoming community.",
     // Interface language (menus, buttons, labels). Available:
     // "en" English · "de" Deutsch · "fr" Français · "es" Español · "it" Italiano
     // "pt-BR" Português (Brasil) · "ru" Русский · "ko" 한국어
@@ -40,7 +40,7 @@ export default {
     // Public address of the site, ending with "/".
     // On GitHub Pages it is https://<user>.github.io/<repository>/
     // (set automatically by the GitHub Actions workflow).
-    url: "https://khelthos.github.io/template-forever/",
+    url: "https://LeoWoW007.github.io/Ensemble_PvE_guild/",
     // Guild logo (SVG or square PNG, at least 256x256 recommended).
     // Empty = demo crest of the faction (crest-alliance.svg / crest-horde.svg).
     logo: "",
