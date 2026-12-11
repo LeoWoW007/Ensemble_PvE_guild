@@ -159,7 +159,7 @@ export default {
   features: {
     news: true,
     roster: true,
-    guides: true,
+    guides: false,
     recruitment: false,
     socialLinks: false,
     themeToggle: false,
