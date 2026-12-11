@@ -4,7 +4,7 @@ description: "Deathmines aka DM."
 pubDate: 2026-11-29
 author: "Solith"
 category: "Events"
-example: N/A
+example: true
 tags:
   - dungeon
   - community
