@@ -1,12 +1,12 @@
 ---
-title: "Recruitment is open"
-description: "The guild is looking for new adventurers for dungeons and raids: here is who we need and how to reach us."
-pubDate: 2026-10-24
-author: "Grukka"
+title: "Recruitment is closed"
+description: "The guild is not especially looking for new adventurers but friends are more than welcome."
+pubDate: 2026-12-11
+author: "Ogregan"
 category: "Recruitment"
 cover: "/images/news/recruitment.svg"
 coverAlt: "Guild banners on a hill at sunset"
-example: true
+example: N/A
 tags:
   - recruitment
   - community
@@ -16,16 +16,13 @@ This is a **demo news item**: edit or delete it and write your own announcements
 
 ## A new adventure begins
 
-With new content on the way we want to grow the roster and form a second group for evening dungeons. Whether you are just starting out or a seasoned veteran, there is a place for you.
+Level up is ongoing before starting any raid
 
 ## Who we are looking for
 
-- Players who are active at least two evenings a week.
-- A cooperative attitude and willingness to learn.
-- Healers and tanks of any class.
+- Old friends who shared with us memories through Azeroth.
 
-> "A guild isn't measured by its gear, but by how many times it gets back up together."
 
 ## How to apply
 
-You'll find every contact on [The guild](../../about/#contacts) page. An officer will get back to you within a few days.
+Contact IG or IRL an officer who will get back to you within a few days.
