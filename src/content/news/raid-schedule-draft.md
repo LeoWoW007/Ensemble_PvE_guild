@@ -1,8 +1,8 @@
 ---
-title: "Raid schedule (draft)"
+title: "Raid schedule (TBD)"
 description: "Demo draft: with draft true this article is only visible in development and is not published."
 pubDate: 2026-10-26
-author: "Vexa"
+author: "Hellinika"
 category: "Raids"
 draft: true
 example: true
