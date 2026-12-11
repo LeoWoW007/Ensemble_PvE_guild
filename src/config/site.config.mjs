@@ -28,7 +28,7 @@ export default {
     tagline: "Together, Forever.",
     // Description for search engines and social previews (~160 characters max).
     description:
-      "Ensemble is an Ally guild in World of Warcraft: Forever: dungeons, raids and a welcoming community.",
+      "Ensemble is an Ally guild in World of Warcraft: Forever: dungeons and a welcoming community, later raiding.",
     // Interface language (menus, buttons, labels). Available:
     // "en" English · "de" Deutsch · "fr" Français · "es" Español · "it" Italiano
     // "pt-BR" Português (Brasil) · "ru" Русский · "ko" 한국어
@@ -56,34 +56,34 @@ export default {
   guild: {
     // Faction: "alliance" or "horde". Changes emblems, illustration, crest
     // and the default color palette.
-    faction: "horde",
+    faction: "Alliance",
     // Preferred race (optional). Does not change the faction. Values:
     // Alliance: "human", "dwarf", "night-elf", "gnome"
     // Horde:    "orc", "undead" (Forsaken), "tauren", "troll"
     // Skyborne (neutral race, the variant picks the faction on Zephras Isle):
     //           "high-order-skyborne" (Alliance), "windshaper-skyborne" (Horde)
-    preferredRace: "orc",
+    preferredRace: "any Ally",
     // Realm and region ("EU", "US", "KR", "TW", "CN").
-    server: "Demo Realm",
+    server: "PvE normal",
     region: "EU",
     // Founding year or date, free text. Empty = not shown.
     founded: "2026",
     // Short introduction shown on the homepage. The full text of the
     // "The guild" page is in src/content/pages/about.md
     description:
-      "We are a group of adventurers who love exploring Azeroth together: weekly dungeons, well-prepared raids and plenty of willingness to help each other.",
+      "We are a group of adventurers who love exploring Azeroth together.",
 
     // Guild ranks, from highest to lowest. The roster uses these names.
-    ranks: ["Guild Master", "Officer", "Veteran", "Member", "Recruit"],
+    ranks: ["Guild Master", "Officer", "Veteran", "Member"],
 
     // Recruitment.
     recruitment: {
       // Status: "open", "limited" or "closed".
-      status: "open",
+      status: "limited",
       message:
-        "We welcome adventurers of every experience level. Punctuality and team spirit matter more than gear.",
+        "We are not especially looking for adventurers currently but friends are more than welcome.",
       // Wanted classes or roles (free text). Empty list = not shown.
-      wanted: ["Healers (any class)", "Warrior or Druid tanks", "Shamans"],
+      wanted: ["N/A"],
       // Link to apply. Empty = the Discord link.
       contactUrl: "",
     },
@@ -93,33 +93,29 @@ export default {
       {
         title: "Dungeons",
         description: "Organized groups to level up and clear dungeons together.",
-        schedule: "Tuesday and Thursday, 9:00 PM",
+        schedule: "Tuesday and Sunday",
       },
       {
         title: "Raids",
         description: "Relaxed progression with strategies prepared in advance.",
-        schedule: "Sunday, 8:30 PM",
+        schedule: "TBD",
       },
       {
         title: "Community",
-        description: "Events, help for new players and evenings in good company.",
+        description: "Events, helping and playing together.",
         schedule: "All week long",
       },
     ],
 
     // Guild goals (short list).
     goals: [
-      "Clear the season's raids with a stable roster",
-      "Guide new players all the way to the level cap",
-      "Keep a respectful and friendly atmosphere",
+      "Palying in a friendship atmosphere",
     ],
 
     // Social links. Leave "" to hide a button.
     social: {
       discord: "",
       website: "",
-      youtube: "",
-      twitch: "",
     },
   },
 
@@ -133,7 +129,7 @@ export default {
     // - "alliance" or "horde": faction palette
     // - a race id (e.g. "dwarf", "night-elf", "orc", "undead"): race-inspired palette
     // - "custom": uses the colors in `customColors`
-    colorPreset: "horde",
+    colorPreset: "alliance",
     // Only used with colorPreset: "custom". HEX colors (#rrggbb).
     // Colors are adjusted automatically to keep text readable.
     customColors: {
@@ -142,7 +138,7 @@ export default {
       background: "#101a29",
     },
     // Typography: "alliance-classic", "horde-war", "arcane", "medieval", "clean".
-    fontPreset: "horde-war",
+    fontPreset: "alliance-classic",
     // Font loading:
     // - "self-hosted": downloaded from Google Fonts at build time and served by
     //   your site (visitors make no requests to Google). Recommended.
@@ -164,9 +160,9 @@ export default {
     news: true,
     roster: true,
     guides: true,
-    recruitment: true,
-    socialLinks: true,
-    themeToggle: true,
+    recruitment: false,
+    socialLinks: false,
+    themeToggle: false,
     search: true,
   },
 
