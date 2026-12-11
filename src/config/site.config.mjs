@@ -147,7 +147,7 @@ export default {
     fontLoading: "self-hosted",
     // Hero background image. Empty = built-in illustration, colored
     // automatically with the chosen palette.
-    backgroundImage: "",
+    backgroundImage: "/images/logo/background007.jpg",
     // Light animations (always disabled for visitors who prefer reduced motion).
     showAnimations: true,
   },
