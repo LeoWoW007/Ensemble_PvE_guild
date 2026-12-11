@@ -1,57 +1,56 @@
 [
   {
-    "id": "grukka",
-    "name": "Grukka",
+    "id": "Ogregan",
+    "name": "Ogregan",
     "race": "Human",
     "class": "Warrior",
     "spec": "Protection",
     "role": "Tank",
-    "rank": "Guild Master",
-    "description": "Founder of the guild. Leads the raids and welcomes newcomers.",
-    "active": true
-  },
-  {
-    "id": "vexa",
-    "name": "Vexa",
-    "race": "Night-elf",
-    "class": "Priest",
-    "spec": "Holy",
     "rank": "Officer",
-    "description": "Leads the healers and handles raid assignments.",
+    "description": "Officer",
     "active": true
   },
   {
-    "id": "moonhorn",
-    "name": "Moonhorn",
+    "id": "Solith",
+    "name": "Solith",
+    "race": "Night-elf",
+    "class": "Rogue",
+    "spec": "Assassination",
+    "rank": "Guild Master",
+    "description": "Genie du Mal",
+    "active": true
+  },
+  {
+    "id": "Hellinika",
+    "name": "Hellinika",
     "race": "Night-elf",
     "class": "Druid",
     "spec": "Restoration",
     "rank": "Officer",
-    "description": "Organizes the Tuesday dungeon groups.",
+    "description": "Officer",
     "active": true
   },
   {
-    "id": "brakka",
-    "name": "Brakka",
-    "race": "Dwarf",
-    "class": "Warrior",
-    "spec": "Protection",
+    "id": "Karlitta",
+    "name": "Karlitta",
+    "race": "Human",
+    "class": "Hunter",
+    "spec": "Precision",
     "rank": "Veteran",
     "active": true
   },
   {
-    "id": "selwyn",
-    "name": "Selwyn",
+    "id": "Faelug",
+    "name": "Faelug",
     "race": "Human",
     "class": "Mage",
     "spec": "Frost",
     "rank": "Veteran",
-    "description": "Prepares the strategies for the toughest encounters.",
     "active": true
   },
   {
-    "id": "morthis",
-    "name": "Morthis",
+    "id": "Nhymeria",
+    "name": "Nhymeria",
     "race": "Gnome",
     "class": "Warlock",
     "spec": "Affliction",
@@ -59,26 +58,26 @@
     "active": true
   },
   {
-    "id": "zanjin",
-    "name": "Zanjin",
+    "id": "Damba",
+    "name": "Damba",
     "race": "Dwarf",
     "class": "Hunter",
     "spec": "Marksmanship",
-    "rank": "Member",
+    "rank": "Officer",
     "active": true
   },
   {
-    "id": "thokk",
-    "name": "Thokk",
+    "id": "Tissya",
+    "name": "Tissya",
     "race": "Dwarf",
     "class": "Shaman",
     "spec": "Enhancement",
     "rank": "Member",
-    "active": true
+    "active": false
   },
   {
-    "id": "ilsa",
-    "name": "Ilsa",
+    "id": "Faniel",
+    "name": "Faniel",
     "race": "Human",
     "class": "Rogue",
     "spec": "Combat",
@@ -86,22 +85,22 @@
     "active": true
   },
   {
-    "id": "gorvak",
-    "name": "Gorvak",
+    "id": "Tiguane",
+    "name": "Tiguane",
     "race": "Night-elf",
-    "class": "Warrior",
-    "spec": "Fury",
+    "class": "Priest",
+    "spec": "Holy",
     "rank": "Member",
     "active": true
   },
   {
-    "id": "elric",
-    "name": "Elric",
+    "id": "Gu",
+    "name": "Gu",
     "race": "Human",
-    "class": "Paladin",
-    "spec": "Holy",
+    "class": "Warlock",
+    "spec": "Affliction",
     "rank": "Member",
-    "description": "Taking a break for a few weeks.",
+    "description": "Taking a break for a few days.",
     "active": false
   }
 ]
