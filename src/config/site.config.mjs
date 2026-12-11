@@ -71,7 +71,7 @@ export default {
     // Short introduction shown on the homepage. The full text of the
     // "The guild" page is in src/content/pages/about.md
     description:
-      "We are a group of adventurers who love exploring Azeroth together.",
+      "We are a group of adventurers exploring Azeroth together.",
 
     // Guild ranks, from highest to lowest. The roster uses these names.
     ranks: ["Guild Master", "Officer", "Veteran", "Member"],
@@ -102,14 +102,14 @@ export default {
       },
       {
         title: "Community",
-        description: "Events, helping and playing together.",
+        description: "Events for helping and playing together.",
         schedule: "All week long",
       },
     ],
 
     // Guild goals (short list).
     goals: [
-      "Playing in a friendship atmosphere",
+      "Playing together in a friendship atmosphere",
     ],
 
     // Social links. Leave "" to hide a button.
