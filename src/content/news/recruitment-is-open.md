@@ -12,8 +12,6 @@ tags:
   - community
 ---
 
-This is a **demo news item**: edit or delete it and write your own announcements in `src/content/news/`.
-
 ## A new adventure begins
 
 Level up is ongoing before starting any raid
