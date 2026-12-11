@@ -64,6 +64,7 @@
     "class": "Hunter",
     "spec": "Marksmanship",
     "rank": "Officer",
+    "description": "Officer",
     "active": true
   },
   {
