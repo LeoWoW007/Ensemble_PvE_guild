@@ -64,7 +64,7 @@ export default {
     //           "high-order-skyborne" (Alliance), "windshaper-skyborne" (Horde)
     preferredRace: "night-elf",
     // Realm and region ("EU", "US", "KR", "TW", "CN").
-    server: "PvE normal",
+    server: "PvE Normal",
     region: "EU",
     // Founding year or date, free text. Empty = not shown.
     founded: "2026",
@@ -109,7 +109,7 @@ export default {
 
     // Guild goals (short list).
     goals: [
-      "Palying in a friendship atmosphere",
+      "Playing in a friendship atmosphere",
     ],
 
     // Social links. Leave "" to hide a button.
