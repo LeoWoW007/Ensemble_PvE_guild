@@ -73,7 +73,7 @@
     "class": "Shaman",
     "spec": "Enhancement",
     "rank": "Member",
-    "active": false
+    "active": true
   },
   {
     "id": "Faniel",
@@ -99,6 +99,25 @@
     "race": "Human",
     "class": "Warlock",
     "spec": "Affliction",
+    "rank": "Member",
+    "active": true
+  },
+  {
+    "id": "Olyver",
+    "name": "Olyver",
+    "race": "Human",
+    "class": "Mage",
+    "spec": "Fire",
+    "rank": "Member",
+    "description": "Taking a break for a few weeks.",
+    "active": false
+  },
+  {
+    "id": "Demandred",
+    "name": "Demandred",
+    "race": "Human",
+    "class": "Priest",
+    "spec": "Shadow",
     "rank": "Member",
     "description": "Taking a break for a few days.",
     "active": false
