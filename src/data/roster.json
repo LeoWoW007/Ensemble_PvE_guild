@@ -23,7 +23,7 @@
   {
     "id": "moonhorn",
     "name": "Moonhorn",
-    "race": "Dwarf",
+    "race": "Night-elf",
     "class": "Druid",
     "spec": "Restoration",
     "rank": "Officer",
@@ -33,7 +33,7 @@
   {
     "id": "brakka",
     "name": "Brakka",
-    "race": "Gnome",
+    "race": "Dwarf",
     "class": "Warrior",
     "spec": "Protection",
     "rank": "Veteran",
@@ -52,7 +52,7 @@
   {
     "id": "morthis",
     "name": "Morthis",
-    "race": "Night-elf",
+    "race": "Gnome",
     "class": "Warlock",
     "spec": "Affliction",
     "rank": "Member",
@@ -70,7 +70,7 @@
   {
     "id": "thokk",
     "name": "Thokk",
-    "race": "Gnome",
+    "race": "Dwarf",
     "class": "Shaman",
     "spec": "Enhancement",
     "rank": "Member",
