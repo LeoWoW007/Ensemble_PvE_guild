@@ -21,14 +21,14 @@ export default {
   // --------------------------------------------------------------------------
   site: {
     // Full guild name, shown in the header, page titles and footer.
-    name: "Ensemble",
+    name: "Guild Ensemble",
     // Short name for the header on phones. Empty = same as `name`.
     shortName: "Ensemble",
     // Motto shown in the homepage hero.
-    tagline: "Together, Forever.",
+    tagline: "Together, We stand!",
     // Description for search engines and social previews (~160 characters max).
     description:
-      "Ensemble is an Ally guild in World of Warcraft: Forever: dungeons and a welcoming community, later raiding.",
+      "Ensemble is an Ally guild in World of Warcraft: Forever. A welcoming community exploring dungeons and later raiding.",
     // Interface language (menus, buttons, labels). Available:
     // "en" English · "de" Deutsch · "fr" Français · "es" Español · "it" Italiano
     // "pt-BR" Português (Brasil) · "ru" Русский · "ko" 한국어
