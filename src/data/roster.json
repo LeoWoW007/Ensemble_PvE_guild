@@ -95,34 +95,6 @@
     "active": true
   },
   {
-    "id": "kaggra",
-    "name": "Kaggra",
-    "race": "Orc",
-    "class": "Mage",
-    "spec": "Fire",
-    "rank": "Recruit",
-    "description": "One of the guild's first Orc Mages.",
-    "active": true
-  },
-  {
-    "id": "rashka",
-    "name": "Rashka",
-    "race": "Troll",
-    "class": "Warlock",
-    "spec": "Destruction",
-    "rank": "Recruit",
-    "active": true
-  },
-  {
-    "id": "tahna",
-    "name": "Tahna",
-    "race": "Tauren",
-    "class": "Hunter",
-    "spec": "Beast Mastery",
-    "rank": "Recruit",
-    "active": true
-  },
-  {
     "id": "elric",
     "name": "Elric",
     "race": "Undead",
