@@ -6,7 +6,7 @@ author: "Ogregan"
 category: "Recruitment"
 cover: "/images/news/recruitment.svg"
 coverAlt: "Guild banners on a hill at sunset"
-example: N/A
+example: true
 tags:
   - recruitment
   - community
