@@ -56,13 +56,13 @@ export default {
   guild: {
     // Faction: "alliance" or "horde". Changes emblems, illustration, crest
     // and the default color palette.
-    faction: "Alliance",
+    faction: "alliance",
     // Preferred race (optional). Does not change the faction. Values:
     // Alliance: "human", "dwarf", "night-elf", "gnome"
     // Horde:    "orc", "undead" (Forsaken), "tauren", "troll"
     // Skyborne (neutral race, the variant picks the faction on Zephras Isle):
     //           "high-order-skyborne" (Alliance), "windshaper-skyborne" (Horde)
-    preferredRace: "any Ally",
+    preferredRace: "night-elf",
     // Realm and region ("EU", "US", "KR", "TW", "CN").
     server: "PvE normal",
     region: "EU",
