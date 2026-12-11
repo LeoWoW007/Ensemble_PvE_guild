@@ -73,7 +73,8 @@
     "class": "Shaman",
     "spec": "Enhancement",
     "rank": "Member",
-    "active": true
+    "description": "If M+ one day on Forever",
+    "active": false
   },
   {
     "id": "Faniel",
