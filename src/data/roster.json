@@ -2,7 +2,7 @@
   {
     "id": "grukka",
     "name": "Grukka",
-    "race": "Orc",
+    "race": "Human",
     "class": "Warrior",
     "spec": "Protection",
     "role": "Tank",
@@ -13,7 +13,7 @@
   {
     "id": "vexa",
     "name": "Vexa",
-    "race": "Troll",
+    "race": "Night-elf",
     "class": "Priest",
     "spec": "Holy",
     "rank": "Officer",
@@ -23,7 +23,7 @@
   {
     "id": "moonhorn",
     "name": "Moonhorn",
-    "race": "Tauren",
+    "race": "Dwarf",
     "class": "Druid",
     "spec": "Restoration",
     "rank": "Officer",
@@ -33,7 +33,7 @@
   {
     "id": "brakka",
     "name": "Brakka",
-    "race": "Tauren",
+    "race": "Gnome",
     "class": "Warrior",
     "spec": "Protection",
     "rank": "Veteran",
@@ -42,7 +42,7 @@
   {
     "id": "selwyn",
     "name": "Selwyn",
-    "race": "Undead",
+    "race": "Human",
     "class": "Mage",
     "spec": "Frost",
     "rank": "Veteran",
@@ -52,7 +52,7 @@
   {
     "id": "morthis",
     "name": "Morthis",
-    "race": "Undead",
+    "race": "Night-elf",
     "class": "Warlock",
     "spec": "Affliction",
     "rank": "Member",
@@ -61,7 +61,7 @@
   {
     "id": "zanjin",
     "name": "Zanjin",
-    "race": "Troll",
+    "race": "Dwarf",
     "class": "Hunter",
     "spec": "Marksmanship",
     "rank": "Member",
@@ -70,7 +70,7 @@
   {
     "id": "thokk",
     "name": "Thokk",
-    "race": "Orc",
+    "race": "Gnome",
     "class": "Shaman",
     "spec": "Enhancement",
     "rank": "Member",
@@ -79,7 +79,7 @@
   {
     "id": "ilsa",
     "name": "Ilsa",
-    "race": "Undead",
+    "race": "Human",
     "class": "Rogue",
     "spec": "Combat",
     "rank": "Member",
@@ -88,7 +88,7 @@
   {
     "id": "gorvak",
     "name": "Gorvak",
-    "race": "Orc",
+    "race": "Night-elf",
     "class": "Warrior",
     "spec": "Fury",
     "rank": "Member",
@@ -97,7 +97,7 @@
   {
     "id": "elric",
     "name": "Elric",
-    "race": "Undead",
+    "race": "Human",
     "class": "Paladin",
     "spec": "Holy",
     "rank": "Member",
