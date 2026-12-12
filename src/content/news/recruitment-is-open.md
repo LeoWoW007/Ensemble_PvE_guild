@@ -20,7 +20,7 @@ Fondée par des joueurs francophones (France, Belgique, Suisse) se connaissant s
 Actuellement, les joueurs montent leurs différents personnages à leur propre rythme et il ne sera envisagé le moment venu que de partir en raid. Pour se faire, une alliance sera probablement nécessaire telle que celle qui a existé à l’époque de Vanilla et BC entre La Main Occulte (MO) et Vae Victis (VV) sur le serveur Garona.
 
 
-C’est un choix d’appliquer un recrutement limité mais toute candidature sera bien évidemment discutée avec soin. A nos anciens compagnons de route sur WoW, n’hésitez pas à nous contacter si besoin de plus d’info.
+C’est un choix d’appliquer un recrutement limité mais toute candidature sera bien évidemment étudiée avec soin. A nos anciens compagnons de route sur WoW, n’hésitez pas à nous contacter si besoin de plus d’info.
 
 Les membres fondateurs
 
