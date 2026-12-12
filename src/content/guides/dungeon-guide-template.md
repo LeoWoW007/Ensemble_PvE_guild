@@ -1,19 +1,16 @@
 ---
-title: "Dungeon guide template"
-description: "An editorial template to copy when writing a dungeon guide: preparation, encounters, group composition and tips."
-pubDate: 2026-10-20
-author: "Moonhorn"
+title: "Dungeon guide"
+description: "Group composition and tips."
+pubDate: 2026-11-20
+author: "Solith"
 type: "dungeon"
 difficulty: "normal"
-featured: true
-example: true
+featured: false
 tags:
   - dungeon
   - pve
-  - template
+  
 ---
-
-This is a **demo guide**, not an official game guide. Copy it into a new file and replace the generic text with information about the dungeon you want to describe.
 
 ## Introduction
 
