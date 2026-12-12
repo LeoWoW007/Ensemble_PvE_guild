@@ -70,7 +70,7 @@
     "id": "Hellinika-R2",
     "name": "Alex Folley",
     "race": "Night-elf",
-    "class": "Drood",
+    "class": "Druid",
     "spec": "Feral",
     "rank": "Member",
     "avatar": "/images/logo/avatar_drood.jpg",
@@ -142,7 +142,7 @@
     "active": true
   },
   {
-    "id": "Nhymeria",
+    "id": "Nhymeria-R",
     "name": "Nhymeria",
     "race": "Gnome",
     "class": "Warlock",
@@ -151,7 +151,7 @@
     "active": true
   },
   {
-    "id": "Damba",
+    "id": "Damba-R",
     "name": "Damba",
     "race": "Dwarf",
     "class": "Hunter",
@@ -180,7 +180,7 @@
     "active": true
   },
   {
-    "id": "Tiguane",
+    "id": "Tiguane-R",
     "name": "Tiguane",
     "race": "Night-elf",
     "class": "Priest",
