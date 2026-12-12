@@ -16,10 +16,8 @@ Event recap.
 
 On Sunday, Van Cleef and Macaron got an unexepected visit.
 
-| Group | Composition | Result |
+| Group | Composition | Completion |
 | --- | --- | --- |
-| Group | Paladin, Priest, Drood, Rogue, Hunter | Cleared |
-
-## What we learned
+| Group | Paladin, Priest, Drood, Rogue, Hunter | Fully cleared |
 
 Thanks to everyone who joined: see you next Sunday!
