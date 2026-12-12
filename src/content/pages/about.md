@@ -11,7 +11,7 @@ description: "History, values and organization of Ensemble, an Ally guild in Wor
 
 ## Our story
 
-Ensemble started as a small group of friends (IG or IRL) who have appreciated exploring Azeroth together and running dungeons and raid together (e.g., Retail).
+Ensemble started as a small group of friends (IG or IRL) who have appreciated exploring Azeroth together while running dungeons and raid (e.g., Retail).
 
 ## Philosophy and values
 
@@ -32,5 +32,5 @@ Ensemble started as a small group of friends (IG or IRL) who have appreciated ex
 
 ## Requirements
 
-We don't ask for a minimum item level. We just expect: being respectful behavior towards everyone.
+We don't ask for a minimum item level. We just expect having respectful behavior towards everyone.
 
