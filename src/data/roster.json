@@ -338,6 +338,7 @@
     "spec": "Enhancement",
     "rank": "Member",
     "description": "If M+ is available one day on Forever",
+    "avatar": "/images/logo/avatar_shaman.jpg",
     "active": false
   },
   {
@@ -348,6 +349,7 @@
     "spec": "Fire",
     "rank": "Member",
     "description": "Taking a break for a few weeks/months.",
+    "avatar": "/images/logo/avatar_mage.jpg",
     "active": false
   }
 ]
