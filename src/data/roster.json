@@ -19,7 +19,7 @@
     "spec": "Discipline",
     "rank": "Guild Master",
     "avatar": "/images/logo/avatar_priest.jpg",
-    "description": "Genie du Mal",
+    "description": "Génie du Mal",
     "active": true
   },
   {
@@ -46,11 +46,12 @@
   },
   {
     "id": "Karlitta",
-    "name": "Karlitta",
+    "name": "Sérénity Hunter",
     "race": "Human",
     "class": "Hunter",
-    "spec": "Survival",
-    "rank": "Veteran",
+    "spec": "Beast Mastery",
+    "avatar": "/images/logo/avatar_hunter.jpg",
+    "rank": "Member",
     "active": true
   },
   {
