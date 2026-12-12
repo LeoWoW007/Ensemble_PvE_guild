@@ -4,7 +4,7 @@ description: "Deadmines aka DM."
 pubDate: 2026-11-29
 author: "Solith"
 category: "Events"
-cover: "/images/news/DM007.jpg"
+cover: "/images/news/DM009.jpg"
 dungeon: true
 tags:
   - dungeon
