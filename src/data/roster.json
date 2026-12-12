@@ -209,32 +209,125 @@
     "description": "Veteran",
     "active": true
   },
-  {
-    "id": "Faelug",
-    "name": "Faelug",
+{
+    "id": "Damba-R1",
+    "name": "Bobby Nash",
     "race": "Human",
-    "class": "Mage",
-    "spec": "Frost",
-    "rank": "Veteran",
+    "class": "Warrior",
+    "spec": "Fury",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_warrior.jpg",
+    "description": "Member",
     "active": true
   },
-  {
-    "id": "Nhymeria-R",
-    "name": "Nhymeria",
+{
+    "id": "Ogregan-R2",
+    "name": "Sypha Morges",
+    "race": "Gnome",
+    "class": "Mage",
+    "spec": "Arcane",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_mage.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Ogregan-R3",
+    "name": "Trevor Valogren",
+    "race": "Night-Elf",
+    "class": "Warrior",
+    "spec": "Arms",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_warlock.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Faelug",
+    "name": "Palameg Bonus",
+    "race": "Human",
+    "class": "Paladin",
+    "spec": "Protection",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_warrior.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Karlitta-R4",
+    "name": "Annaëlle Ciopé",
+    "race": "Human",
+    "class": "Priest",
+    "spec": "Shadow",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_priest.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Tiguane-R2",
+    "name": "Gømen Asaï",
+    "race": "Night-Elf",
+    "class": "Druid",
+    "spec": "Feral",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_drood.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Karlitta-R5",
+    "name": "Abyth Hud",
     "race": "Gnome",
     "class": "Warlock",
     "spec": "Affliction",
     "rank": "Member",
+    "avatar": "/images/logo/avatar_warlock.jpg",
+    "description": "Member",
     "active": true
   },
-  {
-    "id": "Damba-R",
-    "name": "Damba",
-    "race": "Dwarf",
+{
+    "id": "Faniel",
+    "name": "Rosemonde Duchesne",
+    "race": "Human",
+    "class": "Mage",
+    "spec": "Fire",
+    "rank": "Veteran",
+    "avatar": "/images/logo/avatar_warlock.jpg",
+    "description": "Veteran",
+    "active": true
+  },
+{
+    "id": "Solith-R2",
+    "name": "Maieva Moonlight",
+    "race": "Night-Elf",
+    "class": "Druid",
+    "spec": "Restoration",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_drood.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Solith-R3",
+    "name": "Lola Felsong",
+    "race": "Gnome",
+    "class": "Warlock",
+    "spec": "Affliction",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_warlock.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Solith-R4",
+    "name": "Velonara Windrùnner",
+    "race": "High-order-skyborne",
     "class": "Hunter",
     "spec": "Marksmanship",
-    "rank": "Officer",
-    "description": "Officer",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_hunter.jpg",
+    "description": "Member",
     "active": true
   },
   {
@@ -244,35 +337,8 @@
     "class": "Shaman",
     "spec": "Enhancement",
     "rank": "Member",
-    "description": "If M+ one day on Forever",
+    "description": "If M+ is available one day on Forever",
     "active": false
-  },
-  {
-    "id": "Faniel",
-    "name": "Faniel",
-    "race": "Human",
-    "class": "Rogue",
-    "spec": "Combat",
-    "rank": "Member",
-    "active": true
-  },
-  {
-    "id": "Tiguane-R",
-    "name": "Tiguane",
-    "race": "Night-elf",
-    "class": "Priest",
-    "spec": "Holy",
-    "rank": "Member",
-    "active": true
-  },
-  {
-    "id": "Gu-R",
-    "name": "Gu",
-    "race": "Human",
-    "class": "Warlock",
-    "spec": "Affliction",
-    "rank": "Member",
-    "active": true
   },
   {
     "id": "Olyver",
@@ -281,17 +347,7 @@
     "class": "Mage",
     "spec": "Fire",
     "rank": "Member",
-    "description": "Taking a break for a few weeks.",
-    "active": false
-  },
-  {
-    "id": "Demandred",
-    "name": "Demandred",
-    "race": "Human",
-    "class": "Priest",
-    "spec": "Shadow",
-    "rank": "Member",
-    "description": "Taking a break for a few days.",
+    "description": "Taking a break for a few weeks/months.",
     "active": false
   }
 ]
