@@ -146,7 +146,7 @@
 {
     "id": "Karlitta-R1",
     "name": "Tissandra Larêveuse",
-    "race": "Skyborne",
+    "race": "High-order-skyborne",
     "class": "Mage",
     "spec": "Frost",
     "rank": "Member",
@@ -266,7 +266,7 @@
     "active": true
   },
   {
-    "id": "Gu",
+    "id": "Gu-R",
     "name": "Gu",
     "race": "Human",
     "class": "Warlock",
