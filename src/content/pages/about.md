@@ -1,6 +1,6 @@
 ---
 title: "Ensemble"
-description: "History, values and organization of Ensemble, an Ally guild in World of Warcraft: Forever."
+description: "History, behavior and organization of Ensemble, an Ally guild in World of Warcraft: Forever."
 ---
 
 <!--
@@ -13,7 +13,7 @@ description: "History, values and organization of Ensemble, an Ally guild in Wor
 
 Ensemble started as a small group of friends (IG or IRL) who have appreciated exploring Azeroth together while running dungeons and raid (e.g., Retail).
 
-## Philosophy and values
+## Philosophy and behavior
 
 - **Respect first:** no tolerance for toxic behavior, inside or outside the guild.
 - **Helping each other:** experienced players guide those who are still learning.
