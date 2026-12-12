@@ -4,7 +4,7 @@ description: "WoW Forever & Retail."
 pubDate: 2026-12129
 author: "Solith"
 category: "Community"
-cover: "/images/news/Warlock_retail.jpg"
+cover: "/images/logo/Warlock_retail.jpg"
 community: true
 tags:
   - guild
