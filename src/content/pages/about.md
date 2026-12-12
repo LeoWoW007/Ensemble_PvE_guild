@@ -24,7 +24,7 @@ Ensemble started as a small group of friends (IG or IRL) who have appreciated ex
 
 | Rank | Role in the guild |
 | --- | --- |
-| Guild Master | GM aka Guide du Mal |
+| Guild Master | GM aka Génie du Mal |
 | Officer | Organizes raids, dungeons and recruitment |
 | Veteran | Experienced members and a reference for everyone else |
 | Member | Full members of the guild |
