@@ -4,8 +4,8 @@ description: "The guild is not especially looking for new adventurers but friend
 pubDate: 2026-12-11
 author: "Ogregan"
 category: "Recruitment"
-cover: "/images/news/recruitment.svg"
-coverAlt: "Guild banners on a hill at sunset"
+cover: "/images/news/rogue_apply.jpg"
+coverAlt: "You are not prepared!"
 friendship: true
 tags:
   - recruitment
