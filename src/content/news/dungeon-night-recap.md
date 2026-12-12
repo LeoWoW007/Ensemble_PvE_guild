@@ -1,10 +1,10 @@
 ---
-title: "Dungeon night recap"
+title: "Dungeon night #2"
 description: "Deadmines aka DM."
 pubDate: 2026-11-29
 author: "Solith"
 category: "Events"
-cover: "/images/news/Rogue_apply001.jpg"
+cover: "/images/news/DM007.jpg"
 dungeon: true
 tags:
   - dungeon
@@ -20,3 +20,10 @@ On Sunday, Van Cleef and Macaron got an unexepected visit.
 | Group | Paladin, Priest, Drood, Rogue, Hunter | Fully cleared |
 
 Thanks to everyone who joined: see you next Sunday!
+
+## Summary
+
+Seconde sortie en guilde sur WoW Forever:
+
+Celle-ci s’est évidemment déroulée à Ruisselune où nous sommes allé à la rencontre d’Edwin Van Cleef et de Macaron. Après avoir préparé les suites de quêtes liées à la confrérie Défias, l’instance a été nettoyée et les boss finaux n’ont pas pu résisté à nous arguments.
+
