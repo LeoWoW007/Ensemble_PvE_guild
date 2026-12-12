@@ -25,5 +25,5 @@ Thanks to everyone who joined: see you next Sunday!
 
 Seconde sortie en guilde sur WoW Forever:
 
-Celle-ci s’est évidemment déroulée à Ruisselune où nous sommes allé à la rencontre d’Edwin Van Cleef et de Macaron. Après avoir préparé les suites de quêtes liées à la confrérie Défias, l’instance a été nettoyée et les boss finaux n’ont pas pu résisté à nous arguments.
+Celle-ci s’est évidemment déroulée à Ruisselune où nous sommes allés à la rencontre d’Edwin Van Cleef et de Macaron. Après avoir préparé les suites de quêtes liées à la confrérie Défias, l’instance a été nettoyée et les boss finaux n’ont pas pu résisté à nous arguments.
 
