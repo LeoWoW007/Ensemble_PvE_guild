@@ -5,6 +5,7 @@ pubDate: 2026-11-20
 author: "Solith"
 type: "dungeon"
 difficulty: "normal"
+draft: true
 featured: false
 tags:
   - dungeon
