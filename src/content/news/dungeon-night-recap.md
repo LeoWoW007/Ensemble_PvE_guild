@@ -10,8 +10,6 @@ tags:
   - community
 ---
 
-Event recap.
-
 ## How it went
 
 On Sunday, Van Cleef and Macaron got an unexepected visit.
