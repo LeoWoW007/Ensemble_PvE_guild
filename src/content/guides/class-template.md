@@ -2,11 +2,12 @@
 title: "class guide template"
 description: "An editorial template to copy when writing a class guide"
 author: "Solith"
-type: "Class"
-difficulty: "normal & elite"
+date: "2026-12-13"
+type: "class"
+difficulty: "hard"
 featured: true
 quests: true
-cover: /images/logo/sindorei_voleuse.jpg
+cover: /images/logo/sindorei-voleuse.jpg
 tags:
   - class
   - quests
