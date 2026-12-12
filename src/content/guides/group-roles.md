@@ -4,6 +4,7 @@ description: "An introduction to the three group roles, written for new guild me
 pubDate: 2026-10-08
 author: "Selwyn"
 type: "general"
+draft: true
 example: true
 tags:
   - pve
