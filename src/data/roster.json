@@ -11,17 +11,6 @@
     "description": "Officer",
     "active": true
   },
-   {
-    "id": "Solith_GM",
-    "name": "Kleopatra Neferset",
-    "race": "Human",
-    "class": "Priest",
-    "spec": "Discipline",
-    "rank": "Guild Master",
-    "avatar": "/images/logo/avatar_priest.jpg",
-    "description": "Génie du Mal",
-    "active": true
-  },
   {
     "id": "Solith",
     "name": "Solith Shadowsong",
@@ -188,14 +177,14 @@
     "active": true
   },
 {
-    "id": "Solith-R1",
+    "id": "Solith-GM",
     "name": "Benedetta Whitemane",
     "race": "Human",
     "class": "Priest",
     "spec": "Shadow",
-    "rank": "Member",
+    "rank": "Guild Master",
     "avatar": "/images/logo/avatar_priest.jpg",
-    "description": "Member",
+    "description": "Génie du Mal",
     "active": true
   },
 {
@@ -298,7 +287,7 @@
     "active": true
   },
 {
-    "id": "Solith-R2",
+    "id": "Solith-R1",
     "name": "Maieva Moonlight",
     "race": "Night-Elf",
     "class": "Druid",
@@ -320,7 +309,7 @@
     "active": true
   },
 {
-    "id": "Solith-R4",
+    "id": "Solith-R2",
     "name": "Velonara Windrùnner",
     "race": "High-order-skyborne",
     "class": "Hunter",
