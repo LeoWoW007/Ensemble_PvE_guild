@@ -1,10 +1,10 @@
 ---
 title: "Welcome to the guild website"
-description: "The guild website is live: news, roster and everything you need about Ensemble."
+description: "The guild website is live now: news, roster and everything you need to know about Ensemble."
 pubDate: 2026-12-11
 author: "Solith"
 category: "Announcements"
-example: true
+info: true
 tags:
   - community
 ---
