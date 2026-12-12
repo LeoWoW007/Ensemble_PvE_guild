@@ -11,7 +11,7 @@ description: "History, values and organization of Ensemble, an Ally guild in Wor
 
 ## Our story
 
-Ensemble started as a small group of friends (IG or IRL) who appreciated exploring Azeroth together and running dungeons together.
+Ensemble started as a small group of friends (IG or IRL) who have appreciated exploring Azeroth together and running dungeons together.
 
 ## Philosophy and values
 
@@ -24,7 +24,7 @@ Ensemble started as a small group of friends (IG or IRL) who appreciated explori
 
 | Rank | Role in the guild |
 | --- | --- |
-| Guild Master | Leads the guild |
+| Guild Master | GM aka Guide du Mal |
 | Officer | Organizes raids, dungeons and recruitment |
 | Veteran | Experienced members and a reference for everyone else |
 | Member | Full members of the guild |
