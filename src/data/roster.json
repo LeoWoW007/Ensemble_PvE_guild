@@ -30,7 +30,7 @@
     "spec": "Assassination",
     "rank": "Officer",
     "avatar": "/images/logo/avatar_rogue.jpg",
-    "description": "Officier",
+    "description": "Officer",
     "active": true
   },
   {
@@ -85,7 +85,7 @@
     "spec": "Beast Mastery",
     "rank": "Officer",
     "avatar": "/images/logo/avatar_hunter.jpg",
-    "description": "Officier",
+    "description": "Officer",
     "active": true
   },
 {
@@ -129,6 +129,83 @@
     "spec": "Beast Mastery",
     "rank": "Veteran",
     "avatar": "/images/logo/avatar_hunter.jpg",
+    "description": "Veteran",
+    "active": true
+  },
+{
+    "id": "Hellinika-R4",
+    "name": "Zoltan Briznuk",
+    "race": "Dwarf",
+    "class": "Rogue",
+    "spec": "Combat",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_rogue.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Karlitta-R1",
+    "name": "Tissandra Larêveuse",
+    "race": "Skyborne",
+    "class": "Mage",
+    "spec": "Frost",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_mage.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Karlitta-R2",
+    "name": "Drazia Fenrir",
+    "race": "Night-elf",
+    "class": "Warrior",
+    "spec": "Protection",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_warrior.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Tiguane-R2",
+    "name": "Garen Lamenuit",
+    "race": "Night-elf",
+    "class": "Warrior",
+    "spec": "Protection",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_warrior.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Karlitta-R3",
+    "name": "Paladinha Epéeorage",
+    "race": "Human",
+    "class": "Paladin",
+    "spec": "Retribution",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_paladin.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Solith-R1",
+    "name": "Benedetta Whitemane",
+    "race": "Human",
+    "class": "Priest",
+    "spec": "Shadow",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_priest.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Gu",
+    "name": "Gu Dorne",
+    "race": "Gnome",
+    "class": "Warlock",
+    "spec": "Affliction",
+    "rank": "Veteran",
+    "avatar": "/images/logo/avatar_warlock.jpg",
     "description": "Veteran",
     "active": true
   },
