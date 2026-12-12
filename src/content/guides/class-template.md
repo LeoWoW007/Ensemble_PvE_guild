@@ -6,6 +6,7 @@ type: "Class"
 difficulty: "normal & elite"
 featured: true
 quests: true
+cover: /images/logo/sindorei_voleuse.jpg
 tags:
   - class
   - quests
@@ -31,6 +32,7 @@ N’oubliez de prendre vos outils de voleur et vous recevrez votre certificat de
 ### Poisons:
 
 Célèbre suite de quête pour voleurs qui implique l’agent Kaernen et demande un vol à tire sur un Défias tout en crochetant un coffre. Malheureusement tout ne se passe pas comme prévu et il est préférable d’avoir un ami Drood pour dispell un certain poison…
+
 Ceci permet de pouvoir dorénavant craft les poisons pour enduire ses armes!
 
 ### Message de « C »:
