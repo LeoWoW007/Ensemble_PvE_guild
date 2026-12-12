@@ -7,18 +7,30 @@
     "spec": "Protection",
     "role": "Tank",
     "rank": "Officer",
+    "avatar": "/images/logo/avatar_paladin.jpg",
     "description": "Officer",
+    "active": true
+  },
+   {
+    "id": "Solith",
+    "name": "Kleopatra Neferset",
+    "race": "Human",
+    "class": "Priest",
+    "spec": "Discipline",
+    "rank": "Guild Master",
+    "avatar": "/images/logo/avatar_priest.jpg",
+    "description": "Genie du Mal",
     "active": true
   },
   {
     "id": "Solith",
-    "name": "Solith",
+    "name": "Solith Shadowsong",
     "race": "Night-elf",
     "class": "Rogue",
     "spec": "Assassination",
-    "rank": "Guild Master",
+    "rank": "Officer",
     "avatar": "/images/logo/avatar_rogue.jpg",
-    "description": "Genie du Mal",
+    "description": "Officier",
     "active": true
   },
   {
