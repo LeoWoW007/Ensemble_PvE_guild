@@ -1,6 +1,6 @@
 ---
 title: "Dungeon night recap"
-description: "Deathmines aka DM."
+description: "Deadmines aka DM."
 pubDate: 2026-11-29
 author: "Solith"
 category: "Events"
