@@ -12,7 +12,7 @@
     "active": true
   },
    {
-    "id": "Solith",
+    "id": "Solith_GM",
     "name": "Kleopatra Neferset",
     "race": "Human",
     "class": "Priest",
@@ -35,11 +35,12 @@
   },
   {
     "id": "Hellinika",
-    "name": "Hellinika",
+    "name": "Helli Kina",
     "race": "Night-elf",
-    "class": "Druid",
-    "spec": "Restoration",
+    "class": "Hunter",
+    "spec": "Beastmaster",
     "rank": "Officer",
+    "avatar": "/images/logo/avatar_hunter.jpg",
     "description": "Officer",
     "active": true
   },
