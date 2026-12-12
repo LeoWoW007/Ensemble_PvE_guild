@@ -1,7 +1,7 @@
 ---
-title: "WoW"
+title: "Guild info"
 description: "WoW Forever & Retail."
-pubDate: 2026-12129
+pubDate: 2026-12-29
 author: "Solith"
 category: "Community"
 cover: "/images/logo/Warlock_retail.jpg"
