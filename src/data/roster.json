@@ -51,7 +51,85 @@
     "class": "Hunter",
     "spec": "Beast Mastery",
     "avatar": "/images/logo/avatar_hunter.jpg",
+    "rank": "Veteran",
+    "description": "Veteran",
+    "active": true
+  },
+{
+    "id": "Hellinika-R1",
+    "name": "Finkell Drow",
+    "race": "Gnome",
+    "class": "Mage",
+    "spec": "Frost",
     "rank": "Member",
+    "avatar": "/images/logo/avatar_mage.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Hellinika-R2",
+    "name": "Alex Folley",
+    "race": "Night-elf",
+    "class": "Drood",
+    "spec": "Feral",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_drood.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Damba",
+    "name": "Anduriehl Sparrowhawk",
+    "race": "Night-elf",
+    "class": "Hunter",
+    "spec": "Beast Mastery",
+    "rank": "Officer",
+    "avatar": "/images/logo/avatar_hunter.jpg",
+    "description": "Officier",
+    "active": true
+  },
+{
+    "id": "Ogregan-R1",
+    "name": "Leaon Belogran",
+    "race": "Dwarf",
+    "class": "Shaman",
+    "spec": "Enhancement",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_shaman.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Hellinika-R3",
+    "name": "Alistair Albedor",
+    "race": "Human",
+    "class": "Paladin",
+    "spec": "Retribution",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_paladin.jpg",
+    "description": "Member",
+    "active": true
+  },
+{
+    "id": "Tiguane",
+    "name": "Ita Dakimasu",
+    "race": "Human",
+    "class": "Priest",
+    "spec": "Shadow",
+    "rank": "Veteran",
+    "avatar": "/images/logo/avatar_priest.jpg",
+    "description": "Veteran",
+    "active": true
+  },
+{
+    "id": "Nhymeria",
+    "name": "Meredith Boisderose",
+    "race": "Human",
+    "class": "Hunter",
+    "spec": "Beast Mastery",
+    "rank": "Veteran",
+    "avatar": "/images/logo/avatar_hunter.jpg",
+    "description": "Veteran",
     "active": true
   },
   {
