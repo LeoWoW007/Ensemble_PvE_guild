@@ -5,6 +5,7 @@ pubDate: 2026-10-15
 author: "Vexa"
 type: "group"
 difficulty: "easy"
+draft: true
 featured: true
 example: true
 tags:
