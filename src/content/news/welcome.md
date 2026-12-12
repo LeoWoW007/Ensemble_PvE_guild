@@ -4,6 +4,7 @@ description: "The guild website is live now: news, roster and everything you nee
 pubDate: 2026-12-11
 author: "Solith"
 category: "Announcements"
+cover: "/images/news/Sentinelles.jpg"
 info: true
 tags:
   - community
