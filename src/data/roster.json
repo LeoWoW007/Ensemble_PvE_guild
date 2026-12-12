@@ -1,7 +1,7 @@
 [
   {
     "id": "Ogregan",
-    "name": "Juste Delorge",
+    "name": "Juste Delogre",
     "race": "Human",
     "class": "Paladin",
     "spec": "Protection",
@@ -90,7 +90,7 @@
   },
 {
     "id": "Ogregan-R1",
-    "name": "Leaon Belogran",
+    "name": "Leon Belogran",
     "race": "Dwarf",
     "class": "Shaman",
     "spec": "Enhancement",
