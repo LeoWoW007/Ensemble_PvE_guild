@@ -1,7 +1,7 @@
 ---
 title: "Welcome to the guild website"
 description: "The guild website is live now: news, roster and everything you need to know about Ensemble."
-pubDate: 2026-12-11
+pubDate: 2026-11-15
 author: "Solith"
 category: "Announcements"
 cover: "/images/news/Sentinelles.jpg"
