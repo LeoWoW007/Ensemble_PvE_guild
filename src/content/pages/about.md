@@ -11,7 +11,7 @@ description: "History, values and organization of Ensemble, an Ally guild in Wor
 
 ## Our story
 
-Ensemble started as a small group of friends (IG or IRL) who have appreciated exploring Azeroth together and running dungeons together.
+Ensemble started as a small group of friends (IG or IRL) who have appreciated exploring Azeroth together and running dungeons and raid together (e.g., Retail).
 
 ## Philosophy and values
 
