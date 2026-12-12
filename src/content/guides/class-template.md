@@ -1,6 +1,6 @@
 ---
 title: "class guide"
-description: "class quests"
+description: "Class quests of Rogue"
 author: "Solith"
 pubDate: 2026-12-13
 type: "class"
