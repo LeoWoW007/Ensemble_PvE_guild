@@ -1,28 +1,19 @@
 ---
-title: "Dungeon night #2"
-description: "Deadmines aka DM."
-pubDate: 2026-11-29
+title: "WoW"
+description: "WoW Forever & Retail."
+pubDate: 2026-12129
 author: "Solith"
-category: "Events"
-cover: "/images/news/DM009.jpg"
-dungeon: true
+category: "Community"
+cover: "/images/news/Warlock_retail.jpg"
+community: true
 tags:
-  - dungeon
+  - guild
   - community
 ---
 
-## How it went
-
-On Sunday, Van Cleef and Macaron got an unexepected visit.
-
-| Group | Composition | Completion |
-| --- | --- | --- |
-| Group | Paladin, Priest, Drood, Rogue, Hunter | Fully cleared |
-
-Thanks to everyone who joined: see you next Sunday!
-
 ## Summary
 
-Seconde sortie en guilde sur WoW Forever:
+Although, level up is obviously ongoing on Forever, there are some activities on Retail.
 
-Celle-ci s’est évidemment déroulée à Ruisselune où nous sommes allés à la rencontre d’Edwin Van Cleef et de Macaron. Après avoir préparé les suites de quêtes liées à la confrérie Défias, l’instance a été nettoyée et les boss finaux n’ont pas pu résisté à nous arguments.
+Meanwhile, we’re still looking for new stuff on WoW Retail on RP server (e.g., Conseil des Ombres) and looking forward to discovering the future patch 12.2 “Eclipse” and how behaves Xal’atath with the world soul. See you in Azeroth!
+
