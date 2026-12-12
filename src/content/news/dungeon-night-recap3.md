@@ -1,7 +1,7 @@
 ---
 title: "Dungeon night #3"
 description: "Blackfathom Deepses."
-pubDate: 2026-11-25
+pubDate: 2026-11-28
 author: "Solith"
 category: "Events"
 cover: "/images/news/Naga.jpg"
