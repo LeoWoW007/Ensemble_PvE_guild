@@ -2,7 +2,7 @@
 title: "class guide"
 description: "Class quests of Paladin"
 author: "e.g., Ogre"
-pubDate: 2026-12-14
+pubDate: 2026-11-14
 type: "class"
 difficulty: "hard"
 featured: true
