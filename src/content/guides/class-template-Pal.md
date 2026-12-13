@@ -1,7 +1,7 @@
 ---
 title: "class guide"
 description: "Class quests of Paladin"
-author: "Solith"
+author: "e.g., Ogre"
 pubDate: 2026-12-14
 type: "class"
 difficulty: "hard"
@@ -20,10 +20,10 @@ Description of class quests for Pal.
 
 ## Quests
 
-### TBD
+### To be updated
 
-TBD 
+To be updated 
 
-### TBD
+### To be updated
 
-TBD
+To be updated
