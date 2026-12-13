@@ -45,6 +45,17 @@
     "active": true
   },
 {
+    "id": "Vokr",
+    "name": "Vokr Longcanon",
+    "race": "Dwarf",
+    "class": "Hunter",
+    "spec": "Beast Mastery",
+    "avatar": "/images/logo/avatar_hunter.jpg",
+    "rank": "Veteran",
+    "description": "Veteran",
+    "active": true
+  }, 
+{
     "id": "Hellinika-R1",
     "name": "Finkell Drow",
     "race": "Gnome",
