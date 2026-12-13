@@ -161,7 +161,7 @@ export default {
     roster: true,
     guides: true,
     recruitment: false,
-    socialLinks: false,
+    socialLinks: true,
     themeToggle: false,
     search: true,
   },
