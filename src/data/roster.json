@@ -276,6 +276,17 @@
     "active": true
   },
 {
+    "id": "Karlitta-R6",
+    "name": "Karletti Latimide",
+    "race": "Night-elf",
+    "class": "Hunter",
+    "spec": "Beast Mastery",
+    "rank": "Member",
+    "avatar": "/images/logo/avatar_hunter.jpg",
+    "description": "Member",
+    "active": true
+  }, 
+{
     "id": "Faniel",
     "name": "Rosemonde Duchesne",
     "race": "Human",
