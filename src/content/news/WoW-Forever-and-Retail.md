@@ -15,5 +15,5 @@ tags:
 
 Although, level up of toons is obviously ongoing on Forever, there are some activities on Retail.
 
-This means we’re still looking for new stuff on WoW Retail (e.g., RP server like Conseil des Ombres) and looking forward to discovering the future patch 12.2 “Eclipse” and how behaves Xal’atath with the world soul. See you in Azeroth!
+This means we’re still looking for new stuff on WoW Retail (e.g., RP server like Conseil des Ombres) and looking forward to discovering the future patch 12.2 entitled “Eclipse” and see how behaves Xal’atath with the world soul. See you in Azeroth!
 
