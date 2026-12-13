@@ -27,7 +27,7 @@ L’alchimie a haut niveau est divisée en trois grandes sections : les potions,
 Via l’herboristerie, le Lotus noir peut être récolté au niveau 300 pour des potions et flacons puissants mais sont taux de pop est extrêmement faible. Cependant, contrairement à Vanilla, un vendeur situé aux Rives claires en vend au prix bien sûr prohibitif de 50 po.
 
 
-### CD pour transmutationse
+### CD pour transmutations
 
 _ Fer en Or & Mithril en Vrai-Argent : 1h de recharge
 
