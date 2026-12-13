@@ -160,7 +160,7 @@ export default {
     news: true,
     roster: true,
     guides: true,
-    recruitment: false,
+    recruitment: true,
     socialLinks: true,
     themeToggle: false,
     search: true,
