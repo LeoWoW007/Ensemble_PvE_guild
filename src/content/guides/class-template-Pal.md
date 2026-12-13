@@ -7,7 +7,7 @@ type: "class"
 difficulty: "hard"
 featured: true
 quests: true
-cover: "/images/logo/SP-guide.jpg"
+cover: "/images/logo/Pal-guide.jpg"
 tags:
   - class
   - quests
