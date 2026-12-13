@@ -1,0 +1,29 @@
+---
+title: "class guide"
+description: "Class quests of Paladin"
+author: "Solith"
+pubDate: 2026-12-14
+type: "class"
+difficulty: "hard"
+featured: true
+quests: true
+cover: "/images/logo/SP-guide.jpg"
+tags:
+  - class
+  - quests
+
+---
+
+## Introduction
+
+Description of class quests for Pal.
+
+## Quests
+
+### TBD
+
+TBD 
+
+### TBD
+
+TBD
