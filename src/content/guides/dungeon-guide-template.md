@@ -1,52 +1,32 @@
 ---
-title: "Dungeon guide"
-description: "Group composition and tips."
-pubDate: 2026-11-20
+title: "Guild guide"
+description: "Meet the members."
+pubDate: 2026-12-14
 author: "Solith"
-type: "dungeon"
-difficulty: "normal"
-draft: true
+type: "presentation"
+difficulty: "easy"
+draft: false
 featured: false
 tags:
-  - dungeon
-  - pve
+  - presentation
+  - guild
   
 ---
 
 ## Introduction
 
-Describe the dungeon in a few lines: where it is, which level range it is meant for and why it is worth running with the guild.
+A few words about the guild's members.
 
-## Preparation
+## Members
 
-### Gear
+### Solith aka Cristina
 
-List the most useful stats for each role and any recommended gear. Avoid strict requirements for guild groups.
+![Description](/images/news/){: width="400px" }
 
-### Consumables
+Voleur dans l’âme, n’hésite jamais à se fondre dans les Ombres pour progresser au cours de ses aventures en Azeroth. Spécialiste des poisons, ne jure que par la spécialisation « assassin » et laisse le combat ou la finesse à d’autres rogues.
 
-- Food and drink to recover between fights.
-- Potions for emergencies.
-- Reagents for the classes that need them.
+Rerollite aiguë mais sa préférence va pour SP car on ne se refait pas… la maîtrise des Ombres est tellement puissante
 
-## Bosses and encounters
+### Others
 
-### First encounter
-
-Describe the main mechanics in order of importance. For each mechanic explain **what happens**, **who has to react** and **how**.
-
-### Second encounter
-
-Keep lists short: nobody reads long paragraphs in the middle of a fight.
-
-## Group composition
-
-| Role | Main task | Tip |
-| --- | --- | --- |
-| Tank | Hold the enemies' attention | Mark the target before each pull |
-| Healer | Keep the group alive | Manage mana between pulls |
-| DPS | Defeat the enemies | Follow the kill order |
-
-## Final tips
-
-> Write down the most common mistakes you have seen guild groups make and how to avoid them.
+To be updated
