@@ -5,7 +5,7 @@ author: "e.g., Damba"
 pubDate: 2026-11-15
 type: "class"
 difficulty: "hard"
-featured: true
+featured: false
 quests: true
 cover: "/images/news/Warrior.jpg"
 tags:
