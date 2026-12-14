@@ -5,7 +5,7 @@ author: "Solith"
 pubDate: 2026-12-15
 type: "general"
 difficulty: "hard"
-featured: false
+featured: true
 lore: true
 cover: "/images/news/Crocs_du_Pere.jpg"
 tags:
