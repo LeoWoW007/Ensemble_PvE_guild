@@ -5,7 +5,7 @@ author: "Solith"
 pubDate: 2026-11-15
 type: "general"
 difficulty: "hard"
-featured: true
+featured: false
 lore: true
 cover: "/images/news/Tyrande_Sylvanas.jpg"
 tags:
