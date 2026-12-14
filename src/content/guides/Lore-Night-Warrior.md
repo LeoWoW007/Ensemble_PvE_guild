@@ -1,6 +1,6 @@
 ---
 title: "Lore guide"
-description: "Lore in WoW Forever & Retail"
+description: "Lore in WoW Forever & Retail: Night Warrior"
 author: "Solith"
 pubDate: 2026-11-15
 type: "general"
