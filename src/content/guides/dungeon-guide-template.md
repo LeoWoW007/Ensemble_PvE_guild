@@ -27,6 +27,18 @@ Voleur dans l’âme, n’hésite jamais à se fondre dans les Ombres pour progr
 
 Rerollite aiguë mais sa préférence va pour la classe SP car on ne se refait pas… la maîtrise des Ombres est tellement puissante!
 
+Domaine de prédilection: connaissance des métiers
+
+### Hellinika aka Helli Kina
+
+![Description](/images/news/Manoir.jpg)
+
+Soigneur émérite depuis la nuit des temps, connaît les moindres recoins d’Azeroth pour mener son groupe à bon port ou les aider à dénicher des trouvailles cachées pour le commun des mortels.
+
+Rerollite aiguë voire presque incontrôlée lui permettant d’avoir toutes les classes et spécialisations à disposition selon les besoins du groupe!
+
+Domaine de prédilection: mise en place des stratégies
+
 ### Others
 
-To be updated
+To be continued
