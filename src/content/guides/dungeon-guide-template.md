@@ -25,7 +25,7 @@ A few words about the guild's members.
 
 Voleur dans l’âme, n’hésite jamais à se fondre dans les Ombres pour progresser au cours de ses aventures en Azeroth. Spécialiste des poisons, ne jure que par la spécialisation « assassin » et laisse le combat ou la finesse à d’autres rogues.
 
-Rerollite aiguë mais sa préférence va pour SP car on ne se refait pas… la maîtrise des Ombres est tellement puissante
+Rerollite aiguë mais sa préférence va pour la classe SP car on ne se refait pas… la maîtrise des Ombres est tellement puissante!
 
 ### Others
 
