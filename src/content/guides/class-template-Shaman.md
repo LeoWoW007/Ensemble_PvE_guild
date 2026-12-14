@@ -5,7 +5,7 @@ author: "e.g., Ogre"
 pubDate: 2026-11-16
 type: "class"
 difficulty: "hard"
-featured: true
+featured: false
 quests: true
 cover: "/images/news/Shaman.jpg"
 tags:
