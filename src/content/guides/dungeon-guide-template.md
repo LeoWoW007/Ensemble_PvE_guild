@@ -21,7 +21,7 @@ A few words about the guild's members.
 
 ### Solith aka Cristina
 
-![Description](/images/news/){: width="400px" }
+![Description](/images/news/manoir.jpg){: width="400px" }
 
 Voleur dans l’âme, n’hésite jamais à se fondre dans les Ombres pour progresser au cours de ses aventures en Azeroth. Spécialiste des poisons, ne jure que par la spécialisation « assassin » et laisse le combat ou la finesse à d’autres rogues.
 
