@@ -1,6 +1,6 @@
 ---
 title: "Lore guide"
-description: "Lore in WoW Forever & Retail"
+description: "Lore in WoW Forever & Retail: Legendary daggers for Rogue"
 author: "Solith"
 pubDate: 2026-12-15
 type: "general"
