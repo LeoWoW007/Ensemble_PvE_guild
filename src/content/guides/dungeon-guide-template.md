@@ -31,7 +31,7 @@ Domaine de prédilection: connaissance des métiers
 
 ### Hellinika aka Helli Kina
 
-![Description](/images/news/Manoir.jpg)
+![Description](/images/news/Elune.jpg)
 
 Soigneur émérite depuis la nuit des temps, connaît les moindres recoins d’Azeroth pour mener son groupe à bon port ou les aider à dénicher des trouvailles cachées pour le commun des mortels.
 
