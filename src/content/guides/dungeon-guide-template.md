@@ -3,7 +3,7 @@ title: "Guild guide"
 description: "Meet the members."
 pubDate: 2026-12-14
 author: "Solith"
-type: "presentation"
+type: "general"
 difficulty: "easy"
 draft: false
 featured: false
@@ -21,7 +21,7 @@ A few words about the guild's members.
 
 ### Solith aka Cristina
 
-![Description](/images/news/manoir.jpg){: width="400px" }
+![Description](/images/news/Manoir.jpg){: width="400px" }
 
 Voleur dans l’âme, n’hésite jamais à se fondre dans les Ombres pour progresser au cours de ses aventures en Azeroth. Spécialiste des poisons, ne jure que par la spécialisation « assassin » et laisse le combat ou la finesse à d’autres rogues.
 
