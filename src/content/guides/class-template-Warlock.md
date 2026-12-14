@@ -5,7 +5,7 @@ author: "Solith"
 pubDate: 2026-11-17
 type: "class"
 difficulty: "hard"
-featured: true
+featured: false
 quests: true
 cover: "/images/news/Warlock.jpg"
 tags:
