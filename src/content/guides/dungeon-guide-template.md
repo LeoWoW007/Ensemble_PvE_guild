@@ -1,6 +1,6 @@
 ---
 title: "Guild guide"
-description: "Meet the members."
+description: "Meet our members."
 pubDate: 2026-12-14
 author: "Solith"
 type: "general"
