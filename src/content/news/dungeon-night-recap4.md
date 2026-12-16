@@ -25,4 +25,6 @@ Thanks to everyone who joined: see you next Sunday!
 
 Quatrième sortie en guilde sur WoW Forever:
 
-Sortie au donjon d’Ombrecroc à la tombée de la nuit pour faire revenir à la raison les fils d’Arugal. Un certain Rogue a fait exploser la porte principale avec un explosif de fabrication gobeline mais il devra revenir pour faire une visite en toute discrétion… Les coffres verrouillés ne lui ont cependant pas résisté longtemps!
+Sortie au donjon d’Ombrecroc à la tombée de la nuit pour faire revenir à la raison les fils d’Arugal.
+
+Un certain Rogue a fait exploser la porte principale avec un explosif de fabrication gobeline mais il devra revenir pour faire une visite en toute discrétion… Les coffres verrouillés ne lui ont cependant pas résisté longtemps!
