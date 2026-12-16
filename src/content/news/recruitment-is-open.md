@@ -1,7 +1,7 @@
 ---
 title: "Recruitment is limited"
 description: "The guild is not especially looking for new adventurers but friends are more than welcome."
-pubDate: 2026-12-05
+pubDate: 2026-12-11
 author: "Solith"
 category: "Recruitment"
 cover: "/images/news/Rogue_apply001.jpg"
