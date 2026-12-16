@@ -1,10 +1,10 @@
 ---
 title: "Dungeon schedule"
 description: "Next activities."
-pubDate: 2026-12-14
+pubDate: 2026-12-17
 author: "Solith"
 category: "Dungeon"
-cover: "/images/news/Ombrecroc.jpg"
+cover: "/images/news/Prison_SW.jpg"
 draft: false
 dungeon: true
 tags:
@@ -16,7 +16,7 @@ tags:
 
 ### Dungeons
 
-Prochaine sortie planifiée à Ombrecroc pour notamment des quêtes de classe. Mis au calendrier pour dimanche 20/12
+Prochaine sortie concernera notamment la Prison à Stormwind. Mis au calendrier pour de prochaines sorties.
 
 ### Others
 
