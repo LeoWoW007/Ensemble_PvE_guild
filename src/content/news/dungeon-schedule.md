@@ -16,7 +16,7 @@ tags:
 
 ### Dungeons
 
-Prochaine sortie concernera notamment la Prison à Stormwind. Mis au calendrier pour de prochaines sorties.
+Prochaine sortie concernera notamment la Prison à Stormwind. Mis au calendrier pour de prochaines activités.
 
 ### Others
 
