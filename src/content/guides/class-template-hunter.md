@@ -1,7 +1,7 @@
 ---
 title: "class guide"
 description: "Class quests of Hunter"
-author: "e.g., Damba"
+author: "Solith"
 pubDate: 2026-11-16
 type: "class"
 difficulty: "hard"
