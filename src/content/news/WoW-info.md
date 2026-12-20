@@ -8,8 +8,8 @@ cover: "/images/news/eclipse.jpg"
 coverAlt: "Eclipse"
 info: true
 tags:
-  - PvE
-  - community
+-PvE
+-community
 ---
 
 ## Summary of Blibli message i.e., blue post
