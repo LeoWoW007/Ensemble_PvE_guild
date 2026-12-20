@@ -19,4 +19,4 @@ That rhythm kept Azeroth full of things to do. But quantity and frequency of upd
 
 ## Reference of blue post
 
-Original Blue post from Ion: https://worldofwarcraft.blizzard.com/en-gb/news/24317870
+Original blue post from Ion: https://worldofwarcraft.blizzard.com/en-gb/news/24317870
