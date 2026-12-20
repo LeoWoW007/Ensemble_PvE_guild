@@ -1,7 +1,7 @@
 ---
 title: "class guide"
 description: "Class quests of Mage"
-author: "e.g., Helli"
+author: "Solith"
 pubDate: 2026-11-14
 type: "class"
 difficulty: "hard"
