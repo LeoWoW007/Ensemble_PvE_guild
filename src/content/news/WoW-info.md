@@ -3,7 +3,7 @@ title: "BliBli update"
 description: "Delay regarding patch 12.2 Eclipse."
 pubDate: 2026-12-19
 author: "Solith"
-category: "Info"
+category: "Announcements"
 cover: "/images/news/eclipse.jpg"
 coverAlt: "Xal'Atath"
 info: true
