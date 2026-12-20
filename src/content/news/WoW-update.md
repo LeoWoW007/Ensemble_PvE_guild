@@ -7,7 +7,7 @@ category: "Announcements"
 cover: "/images/news/eclipse.jpg"
 info: true
 tags:
-  - PvE
+  - pve
   - community
 ---
 
