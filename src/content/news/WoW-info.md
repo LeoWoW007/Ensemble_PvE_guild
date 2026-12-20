@@ -1,15 +1,14 @@
 ---
-title: "BliBli update"
-description: "Delay regarding patch 12.2 Eclipse."
+title: "WoW update"
+description: "WoW delay for patch Eclipse."
 pubDate: 2026-12-19
 author: "Solith"
 category: "Announcements"
 cover: "/images/news/eclipse.jpg"
-coverAlt: "Eclipse"
-info: true
+community: true
 tags:
--PvE
--community
+  - PvE
+  - community
 ---
 
 ## Summary of Blibli message i.e., blue post
