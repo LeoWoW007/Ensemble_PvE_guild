@@ -5,7 +5,7 @@ pubDate: 2026-12-19
 author: "Solith"
 category: "Announcements"
 cover: "/images/news/eclipse.jpg"
-coverAlt: "Xal'Atath"
+coverAlt: "Eclipse"
 info: true
 tags:
   - PvE
