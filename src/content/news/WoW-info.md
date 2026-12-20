@@ -1,3 +1,4 @@
+---
 title: "BliBli update"
 description: "Delay regarding patch 12.2 Eclipse."
 pubDate: 2026-12-19
