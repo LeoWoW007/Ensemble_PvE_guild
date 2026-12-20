@@ -20,10 +20,17 @@ Description of class quests for Hunter.
 
 ## Quests
 
-### To be updated
+### Le premier familier (Pet)
 
-To be updated 
+Une suite de 4 quêtes (exception pour les Eolides avec 5 quêtes) au cours desquelles différents bêtes devront être apprivoisées avant d’entraîner celle-ci. Le listing se trouve ci-dessous:
 
-### To be updated
+Humain: sanglier Rochecuir, loup Forestier gris et jeune Ours des forêts
+Nain: grand Sanglier des rochers, Léopard des neiges et ours Griffeglace
+Elfe de la Nuit: rôdeuse Tissebois, rôdeur Sabre-de-nuit et hurleur Strigid
+Eolide : Clampant chantevent, Trotteur des trombes hargneux et alpha Vuldrène
 
-To be updated
+### Charme du Chassou
+
+Une suite de 4 quêtes qui vous emmènera à Azshara avant la quête finale au Temple englouti où Morphaz devra être down pour récupérer l’item appelé la Dent de Morphaz.
+
+En récompense, soit un trinket ou une arme d’hast rare!
