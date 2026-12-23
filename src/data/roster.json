@@ -54,6 +54,17 @@
     "rank": "Veteran",
     "description": "Veteran",
     "active": true
+  },
+  {
+    "id": "Nhymeria-R1",
+    "name": "Nhym Eria",
+    "race": "Gnome",
+    "class": "Warlock",
+    "spec": "Destruction",
+    "avatar": "/images/logo/avatar_warlock.jpg",
+    "rank": "Veteran",
+    "description": "Veteran",
+    "active": true
   }, 
 {
     "id": "Hellinika-R1",
