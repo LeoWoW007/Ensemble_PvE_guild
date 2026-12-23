@@ -25,8 +25,11 @@ Description of class quests for Hunter.
 Une suite de 4 quêtes (exception pour les Eolides avec 5 quêtes) au cours desquelles différents bêtes devront être apprivoisées avant d’entraîner celle-ci. Le listing se trouve ci-dessous:
 
 Humain: sanglier Rochecuir, loup Forestier gris et jeune Ours des forêts
+
 Nain: grand Sanglier des rochers, Léopard des neiges et ours Griffeglace
+
 Elfe de la Nuit: rôdeuse Tissebois, rôdeur Sabre-de-nuit et hurleur Strigid
+
 Eolide : Clampant chantevent, Trotteur des trombes hargneux et alpha Vuldrène
 
 ### Charme du Chassou
