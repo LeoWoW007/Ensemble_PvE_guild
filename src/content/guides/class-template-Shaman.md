@@ -1,7 +1,7 @@
 ---
 title: "class guide"
 description: "Class quests of Shaman"
-author: "e.g., Ogre"
+author: "e.g., Helli"
 pubDate: 2026-11-16
 type: "class"
 difficulty: "hard"
