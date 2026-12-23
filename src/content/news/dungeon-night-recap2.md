@@ -1,7 +1,7 @@
 ---
 title: "Dungeon night #1"
 description: "Hall of Thanes."
-pubDate: 2026-11-22
+pubDate: 2026-11-25
 author: "Solith"
 category: "Events"
 cover: "/images/news/Thanes_hall.jpg"
