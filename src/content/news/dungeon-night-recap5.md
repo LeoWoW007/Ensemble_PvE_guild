@@ -1,6 +1,6 @@
 ---
 title: "Dungeon night #5"
-description: "Prison SW."
+description: "Stockade - SW."
 pubDate: 2026-12-23
 author: "Solith"
 category: "Events"
@@ -13,7 +13,7 @@ tags:
 
 ## How it went
 
-On Sunday, we visited the Prison in Stormwind.
+On Sunday, we visited the Stockade in Stormwind.
 
 | Group | Composition | Completion |
 | --- | --- | --- |
