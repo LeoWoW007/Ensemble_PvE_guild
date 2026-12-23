@@ -4,7 +4,7 @@ description: "Next activities."
 pubDate: 2026-12-17
 author: "Solith"
 category: "Dungeon"
-cover: "/images/news/Prison_SW.jpg"
+cover: "/images/news/Mona-ecarlate.jpg"
 draft: false
 dungeon: true
 tags:
@@ -16,7 +16,7 @@ tags:
 
 ### Dungeons
 
-Prochaine sortie concernera notamment la Prison à Stormwind. Mis au calendrier pour de prochaines activités.
+Prochaine sortie concernera notamment le Monastère écarlate et ses différentes ailes. Mis au calendrier pour de prochaines activités.
 
 ### Others
 
