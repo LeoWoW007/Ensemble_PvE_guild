@@ -1,7 +1,7 @@
 ---
 title: "Dungeon night #2"
 description: "Deadmines aka DM."
-pubDate: 2026-11-21
+pubDate: 2026-11-25
 author: "Solith"
 category: "Events"
 cover: "/images/news/DM009.jpg"
