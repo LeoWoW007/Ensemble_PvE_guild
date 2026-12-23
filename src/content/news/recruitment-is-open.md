@@ -17,7 +17,7 @@ The guild Ensemble has been founded on EU realm with Normal PvE ruleset in 2026.
 
 Fondée par des joueurs francophones (France, Belgique, Suisse) se connaissant soit IG ou IRL, certains de ses membres fondateurs écument WoW depuis Vanilla alors que d’autres ont découvert le jeu au fil des extensions. Une guilde Ensemble existe également sur Retail sur serveur RP et ses membres découvrent le contenu sur les deux versions du jeu. Guilde composée principalement de joueurs 40+ qui se sont connus IG au travers des différentes extensions sur Retail ou de connaissances IRL.
 
-Actuellement, les joueurs montent leurs différents personnages à leur propre rythme et il ne sera envisagé le moment venu que de partir en raid. Pour se faire, une alliance sera probablement nécessaire telle que celle qui a existé à l’époque de Vanilla et BC entre La Main Occulte (MO) et Vae Victis (VV) sur le serveur Garona.
+Actuellement, les joueurs montent leurs différents personnages à leur propre rythme et il ne sera envisagé le moment venu que de partir en raid. Pour se faire, une alliance sera probablement nécessaire telle que celle qui a existé à l’époque de Vanilla et BC entre La Main Occulte (MO) et Vaë Victis (VV) sur le serveur Garona.
 
 
 C’est un choix d’appliquer un recrutement limité mais toute candidature sera bien évidemment étudiée avec soin. A nos anciens compagnons de route sur WoW, n’hésitez pas à nous contacter si besoin de plus d’info.
