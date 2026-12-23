@@ -1,7 +1,7 @@
 ---
 title: "class guide"
 description: "Class quests of Drood"
-author: "e.g., Helli"
+author: "Solith"
 pubDate: 2026-11-17
 type: "class"
 difficulty: "hard"
