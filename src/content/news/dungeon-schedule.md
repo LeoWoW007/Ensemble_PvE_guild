@@ -1,7 +1,7 @@
 ---
 title: "Dungeon schedule"
 description: "Next activities."
-pubDate: 2026-12-17
+pubDate: 2026-12-24
 author: "Solith"
 category: "Dungeon"
 cover: "/images/news/Mona-ecarlate.jpg"
