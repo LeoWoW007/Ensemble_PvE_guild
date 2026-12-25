@@ -4,7 +4,7 @@ description: "Next activities."
 pubDate: 2026-12-24
 author: "Solith"
 category: "Dungeon"
-cover: "/images/news/Mona-ecarlate.jpg"
+cover: "/images/news/Scarlet-Mona.jpg"
 draft: false
 dungeon: true
 tags:
