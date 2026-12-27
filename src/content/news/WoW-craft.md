@@ -19,5 +19,5 @@ Pour les plantes de haut niveau càd Gromsang, Sansam doré, Feuillerêve, Sauge
 
 ## Tips
 
-Pour le métier forge, il y a un gap dans l’apprentissage via l’instructeur à Stormwind. Il est intéressant de passer à IF pour apprendre par exemple des crafts impliquant les barres de fer pour atteindre le niveau 150.
+Pour le métier Forge, il y a un gap dans l’apprentissage via l’instructeur à Stormwind. Il est intéressant de passer à IF pour apprendre par exemple des crafts impliquant les barres de fer pour atteindre le niveau 150.
 
