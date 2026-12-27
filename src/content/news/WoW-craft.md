@@ -15,7 +15,7 @@ tags:
 
 Pour le métier de collecte Herboristerie, un hotfix a été déployé par Blizzard. Celui-ci augmente le nombre de plantes récoltées et ce quelque soit le niveau des plantes.
 
-Pour les plantes de haut niveau càd Gromsang, Sansam doré, Feuillerêve, Sauge-argent des montagnes, Fleur de peste, Calot de glace, Sauge démoniaque et Hantefeuille, leur récolte octroie une chance de proc un Lotus noir avec une probabilité de 1 à 3%. Le lotus noir lui-même permet d’avoir une chance d’en recevoir un second.
+Pour les plantes de haut niveau càd Gromsang, Sansam doré, Feuillerêve, Sauge-argent des montagnes, Fleur de peste, Calot de glace, Sauge démoniaque et Hantefeuille, leur récolte octroie dorénavant une chance de proc un Lotus noir avec une probabilité de 1 à 3%. Le lotus noir lui-même permet d’avoir une chance d’en recevoir un second.
 
 ## Tips
 
