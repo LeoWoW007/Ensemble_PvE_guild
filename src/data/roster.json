@@ -56,6 +56,28 @@
     "active": true
   },
   {
+    "id": "Vokr-R1",
+    "name": "Vokr Mandesprit",
+    "race": "Dwarf",
+    "class": "Shaman",
+    "spec": "Elemental",
+    "avatar": "/images/logo/avatar_shaman.jpg",
+    "rank": "Member",
+    "description": "Member",
+    "active": true
+  },
+  {
+    "id": "Hetalia",
+    "name": "Hethalia Doucerage",
+    "race": "Human",
+    "class": "Priest",
+    "spec": "Discipline",
+    "avatar": "/images/logo/avatar_priest.jpg",
+    "rank": "Veteran",
+    "description": "Veteran",
+    "active": true
+  },
+  {
     "id": "Nhymeria-R1",
     "name": "Nhym Eria",
     "race": "Gnome",
