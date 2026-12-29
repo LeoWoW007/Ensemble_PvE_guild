@@ -52,4 +52,4 @@ En récompense, un trinket rare!
 
 Suite de 4 quêtes dont les premières s’enchaînent au cratère d’Un’Goro avant une visite au temple englouti où il faut récupérer la Liane putride sur Atal'alarion.
 
-Récompense rare à la clé: soit un plastron ou un bâton!
+Récompense rare à la clé: un plastron et un bâton!
