@@ -25,8 +25,11 @@ Description of class quests for Shaman.
 Les différents totems se récupèrent au fur et à mesure du leveling avec un nombre de quêtes variables selon le niveau requis et la classe pour l’obtention de ceux-ci (habituellement de 3 à 6 quêtes):
 
 Terre: niveau 4 requis
+
 Feu: niveau 10 requis (à noter en récompense également une relique, item inhabituel)
+
 Eau: niveau 20 requis
+
 Air: niveau 30 requis
 
 ### Les armes de la tempête
