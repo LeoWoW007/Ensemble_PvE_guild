@@ -2,7 +2,7 @@
 title: "class guide"
 description: "Class quests of Mage"
 author: "Solith"
-pubDate: 2026-11-14
+pubDate: 2026-11-15
 type: "class"
 difficulty: "hard"
 featured: true
