@@ -54,7 +54,7 @@ En récompense, un livre main gauche rare!
 
 Une suite de 4 quêtes démarrant en Azshara auprès de Xylem et finissant au Temple englouti d’Atal’Hakkar où se récupère le Fragment d'arcane sur Morphaz.
 
-En récompense, une dague de caster, un trinket ou un collier rare!
+En récompense, une dague de caster, un trinket et un collier rare!
 
 ### Sheep (enfin en cochon)
 
