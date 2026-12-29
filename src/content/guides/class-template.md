@@ -44,4 +44,21 @@ Longue suite de quête qui vous emmène à Ombrecroc puis au Monastère écarlat
 
 Anneau et épée uniquement pour la classe voleur en récompense : un must have pour la spécialisation combat!
 
-To be continued...
+### Ravenholdt
+
+Parler à votre maître de classe pour recevoir un message vous envoyant au manoir de Ravenholdt. Cela débloquera une série de 8 quêtes de la ligue des assassins envers le syndicat.
+
+Note: n’oubliez d’apprendre votre compétence détection des pièges si vous ne voulez pas avoir de mauvaises surprises au manoir!
+
+### Le talisman de Kazdor
+
+Une suite de 5 quêtes lors de laquelle une visite de Zul’Farrak s’imposera avant de piéger un item que vous remettrez à « C » alias un mage du Syndicat.
+
+En récompense, une cape rare!.
+
+### La clé d’Azur
+
+Une suite de 4 quêtes qui enverra voir l’Archimage Xylem et se terminera au temple englouti d’Atal’Hakkar contre Morphaz.
+
+En récompense, item tête, item bottes et cape rare!.
+
