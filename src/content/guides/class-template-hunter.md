@@ -36,4 +36,4 @@ Eolide : Clampant chantevent, Trotteur des trombes hargneux et alpha Vuldrène
 
 Une suite de 4 quêtes qui vous emmènera à Azshara avant la quête finale au Temple englouti où Morphaz devra être down pour récupérer l’item appelé la Dent de Morphaz.
 
-En récompense, soit un trinket ou une arme d’hast rare!
+En récompense, un trinket et une arme d’hast rare!
