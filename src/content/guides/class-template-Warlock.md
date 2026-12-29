@@ -25,8 +25,11 @@ Description of class quests for Warlock.
 L’apprentissage des différentes invocations s’apprend au fur et à mesure du leveling et nécessite une suite de quêtes à réaliser (souvent 3 à 5 quêtes):
 
 Diablotin: niveau 1 (3 ou 4 recommandé)
+
 Marcheur du vide: niveau 10 requis
+
 Succube: niveau 20 requis (à noter en récompense également un sac pour 14 fragments d’âme)
+
 Chasseur corrompu: niveau 30 requis (à noter en récompense également un sac pour 16 fragments d’âme)
 
 ### Orbe de Soran'ruk
