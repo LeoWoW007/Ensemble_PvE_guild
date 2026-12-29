@@ -67,6 +67,17 @@
     "active": true
   },
   {
+    "id": "Vokr-R2",
+    "name": "Vokr Tissemana",
+    "race": "Gnome",
+    "class": "Mage",
+    "spec": "Frost",
+    "avatar": "/images/logo/avatar_mage.jpg",
+    "rank": "Member",
+    "description": "Member",
+    "active": true
+  },
+  {
     "id": "Hetalia",
     "name": "Hethalia Doucerage",
     "race": "Human",
