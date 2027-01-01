@@ -78,6 +78,17 @@
     "active": true
   },
   {
+    "id": "Ctulu",
+    "name": "Rasalgûl Ctulu",
+    "race": "Humanf",
+    "class": "Warlock",
+    "spec": "Demonology",
+    "avatar": "/images/logo/avatar_warlock.jpg",
+    "rank": "Veteran",
+    "description": "Veteran",
+    "active": true
+  },
+  {
     "id": "Hetalia",
     "name": "Hethalia Doucerage",
     "race": "Human",
